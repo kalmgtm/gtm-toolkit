@@ -18,6 +18,8 @@ from datetime import datetime
 import anthropic
 
 from dotenv import load_dotenv
+# Project .env first, then ~/.env as a fallback
+load_dotenv(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".env"))
 load_dotenv(os.path.expanduser("~/.env"))
 
 ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY")

@@ -29,9 +29,18 @@ Classifies inbound replies into 10 categories (INTERESTED, REFERRAL, OBJECTION, 
 
 - **Input:** Single reply (paste) or batch CSV
 - **Output:** Classified CSV sorted by priority
-- **Accuracy:** 10/10 on test set
+- **Accuracy:** 10/10 on a small test set of made-up replies
+- **Sample data:** `test_replies.csv` and `classified_test_replies.csv` are fictional. No real prospects or companies.
 - **Run:** `python3 reply-classifier/reply_classifier.py replies.csv`
 - **UI:** `streamlit run reply-classifier/reply_classifier_app.py`
+
+### Enrichment Pipeline
+Researches each company through its website, recent news, and hiring activity, then uses Claude to extract structured data and score it against your ICP. See the [full docs](enrichment-pipeline/README.md).
+
+- **Input:** CSV of company domains, or a comma-separated list
+- **Output:** Enriched CSV with industry, size, funding, tech stack, key people, hiring roles, news, score, and verdict
+- **Speed:** ~12 seconds per company
+- **Run:** `python3 enrichment-pipeline/enrich.py domains.csv --icp "your ICP here"`
 
 ## Setup
 

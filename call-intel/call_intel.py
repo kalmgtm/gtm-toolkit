@@ -24,6 +24,8 @@ from exa_py import Exa
 import anthropic
 
 from dotenv import load_dotenv
+# Project .env first, then ~/.env as a fallback
+load_dotenv(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".env"))
 load_dotenv(os.path.expanduser("~/.env"))
 
 EXA_API_KEY = os.getenv("EXA_API_KEY")
