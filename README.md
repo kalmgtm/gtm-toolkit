@@ -1,6 +1,6 @@
 # GTM Toolkit
 
-Tools for building and running B2B outbound pipeline -- from account scoring to call research to reply handling to job search automation.
+Tools for building and running B2B outbound pipeline -- from account scoring to call research to reply handling.
 
 Built with Python, Claude API (Anthropic), Exa API, and Streamlit.
 
@@ -33,13 +33,6 @@ Classifies inbound replies into 10 categories (INTERESTED, REFERRAL, OBJECTION, 
 - **Run:** `python3 reply-classifier/reply_classifier.py replies.csv`
 - **UI:** `streamlit run reply-classifier/reply_classifier_app.py`
 
-### Job Search
-Automated GTM engineer job search across 60+ queries. Multi-stage scoring (quick score + deep page analysis), job type classification, and personalized outreach strategy per role.
-
-- **Input:** Runs automatically against configured queries
-- **Output:** Ranked results with scores, reasons, and "lead with" recommendations
-- **Run:** `python3 job-search/job_search.py` (add `--daily` for email digest)
-
 ## Setup
 
 ```bash
@@ -53,6 +46,5 @@ pip install requests anthropic exa-py streamlit beautifulsoup4 python-dotenv
 ## Stack
 - **AI:** Claude API (Anthropic) for scoring, synthesis, classification, and email generation
 - **Research:** Exa API for real-time company news, hiring signals, and person content
-- **Search:** Serper API for job board queries
 - **UI:** Streamlit for interactive dashboards
 - **Language:** Python
