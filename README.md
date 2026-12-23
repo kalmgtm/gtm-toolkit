@@ -43,6 +43,13 @@ Researches each company through its website, recent news, and hiring activity, t
 - **Speed:** ~12 seconds per company
 - **Run:** `python3 enrichment-pipeline/enrich.py domains.csv --icp "your ICP here"`
 
+### Outbound Engine (demo)
+Runs the full flow on fictional healthcare accounts: research, personalized email, approval, reply handling, follow-up, and a pipeline report. Nothing is sent. See the [full docs](outbound-engine/README.md).
+
+- **Input:** Eight fictional accounts with sample sources and replies
+- **Output:** `report.html` and `run.json`
+- **Run:** `python3 outbound-engine/engine.py` (replays a recorded run, no API key needed)
+
 ## Setup
 
 ```bash

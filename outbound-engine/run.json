@@ -1,0 +1,263 @@
+[
+ {
+  "company": "Alderway Orthopedics",
+  "contact": "Dana Whitlock",
+  "title": "VP of Revenue Cycle",
+  "stage": "booking a call",
+  "why": "Dana is overwhelmed with auths after the new clinics opened, wants a call the week of January 4, and asks about athenahealth compatibility.",
+  "due": "2026-12-23",
+  "sent": true,
+  "replied": true,
+  "research": {
+   "situation": "Alderway Orthopedics opened its ninth and tenth clinics in December 2026 and is advertising four Prior Authorization Specialist openings to submit and track imaging and surgery authorizations.",
+   "why_it_matters": "A VP of Revenue Cycle may be looking at how to handle authorization work across six payer portals as the group grows, and Example Health AI could prepare requests for staff to review and submit, though the sources do not state that authorizations are a problem.",
+   "facts": [
+    {
+     "claim": "Alderway added two clinics in December 2026, bringing it to ten.",
+     "quote": "Alderway Orthopedics opened its ninth and tenth clinics this month.",
+     "source_id": "alderway-1"
+    },
+    {
+     "claim": "The group schedules about 1,400 surgical consults a month across two states.",
+     "quote": "The group now schedules about 1,400 surgical consults a month across Ohio and Indiana.",
+     "source_id": "alderway-1"
+    },
+    {
+     "claim": "Alderway is advertising four Prior Authorization Specialist openings.",
+     "quote": "Prior Authorization Specialist (4 openings).",
+     "source_id": "alderway-2"
+    }
+   ],
+   "unknowns": [
+    "Whether the four openings are new positions or replacements for departing staff",
+    "How many prior authorization requests Alderway submits each month, and how many of its surgical consults lead to one",
+    "Current denial rates, turnaround times and any backlog",
+    "How large the current authorization team is and whether it is centralized or spread across clinics",
+    "Which six payer portals staff use",
+    "Which EHR and any authorization software or outsourced vendor Alderway uses today",
+    "Whether the VP of Revenue Cycle owns prior authorization and the budget for it",
+    "Whether Alderway is open to or already evaluating AI tools for this work"
+   ]
+  },
+  "draft": {
+   "subject": "prior auth hiring",
+   "body": "Hi Dana,\n\nAlderway opened its ninth and tenth clinics in December and is hiring four prior authorization specialists. My guess is that imaging and surgery requests are taking up more staff time as you grow, though I could be wrong.\n\nExample Health AI reads the chart, fills in the payer's form and lists any missing evidence, so your staff can review and submit each request.\n\nAre those four roles new positions or replacements?"
+  },
+  "reply": "This is timely, we're drowning in auths after the new clinics. Can you do a call the week of January 4? Also, does it work with athenahealth?",
+  "response": "Hi Dana,\n\nHappy to do a call the week of January 4. Would Monday the 4th or Tuesday the 5th suit you, and what time works best?\n\nI don't have a confirmed answer on athenahealth, so I will find out and let you know.\n\nIt would also help to hear which requests are taking the most staff time.",
+  "category": "interested"
+ },
+ {
+  "company": "Brightmoor Cardiology",
+  "contact": "Luis Ferrante",
+  "title": "Chief Operating Officer",
+  "stage": "follow up later",
+  "why": "Luis says the timing is wrong because of an EHR migration through the end of March and asks us to try him in April.",
+  "due": "2027-04-01",
+  "sent": true,
+  "replied": true,
+  "research": {
+   "situation": "Brightmoor Cardiology has named Luis Ferrante as Chief Operating Officer, and he says his first priority is cutting the time patients wait between a cardiology referral and an approved scan.",
+   "why_it_matters": "If prior authorization is part of that wait, a tool that drafts payer requests and lists missing evidence for staff to review and submit could support the first priority he named publicly.",
+   "facts": [
+    {
+     "claim": "Luis Ferrante was named Chief Operating Officer, in an item dated 2026-12-02.",
+     "quote": "Brightmoor Cardiology named Luis Ferrante as Chief Operating Officer.",
+     "source_id": "brightmoor-1"
+    },
+    {
+     "claim": "His stated first priority is shortening the wait between referral and approved scan.",
+     "quote": "his first priority is cutting the time patients wait between a cardiology referral and an approved scan",
+     "source_id": "brightmoor-1"
+    }
+   ],
+   "unknowns": [
+    "How long patients currently wait between referral and approved scan",
+    "How much of that wait comes from prior authorization rather than scheduling, referral intake or other steps",
+    "How many prior authorization requests the clinic handles, and for which scans and payers",
+    "Who prepares and submits requests today, and whether a tool or outside service is already used",
+    "How often requests are denied or returned for missing evidence",
+    "Which chart system the clinic uses",
+    "Whether there is a target, budget or timeline for this priority, and who else would be involved in a decision",
+    "When Luis Ferrante started or will start in the role"
+   ]
+  },
+  "draft": {
+   "subject": "referral to scan",
+   "body": "Hi Luis,\n\nCongratulations on the COO role at Brightmoor. Cutting the wait between a cardiology referral and an approved scan is a great first priority for patients.\n\nMy guess is that prior authorization accounts for some of that wait. Example Health AI reads the chart, fills in the payer's form and lists any missing evidence, so your staff can review and submit each request.\n\nIs prior authorization a big part of the delay, or is it mostly something else?"
+  },
+  "reply": "Not the right time. We're mid EHR migration until the end of March. Try me in April.",
+  "response": "Hi Luis,\n\nThanks for letting me know. An EHR migration is plenty to have on your plate, so I'll leave you to it and get back in touch in April.\n\nI hope the rest of the migration goes smoothly.",
+  "category": "later"
+ },
+ {
+  "company": "Corvane Infusion Centers",
+  "contact": "Priya Raman",
+  "title": "Director of Patient Access",
+  "stage": "answer objection",
+  "why": "Priya says a similar tool they looked at last year got clinical criteria wrong too often, so nurses had to redo the work.",
+  "due": "2026-12-23",
+  "sent": true,
+  "replied": true,
+  "research": {
+   "situation": "As of a November 24, 2026 report, Corvane Infusion Centers has acquired two infusion sites in Tennessee, reaching 17 locations, and says it will centralize patient access and benefits verification in one team.",
+   "why_it_matters": "A Director of Patient Access may be involved in bringing work from 17 locations into one team, so if prior authorization is part of that work, drafted requests and missing-evidence lists that staff review and submit could be relevant.",
+   "facts": [
+    {
+     "claim": "Corvane acquired two infusion sites in Tennessee.",
+     "quote": "Corvane Infusion Centers acquired two infusion sites in Tennessee",
+     "source_id": "corvane-1"
+    },
+    {
+     "claim": "The acquisition brought Corvane's network to 17 locations.",
+     "quote": "bringing its network to 17 locations",
+     "source_id": "corvane-1"
+    },
+    {
+     "claim": "Corvane plans to centralize patient access and benefits verification in one team.",
+     "quote": "The company said it will centralize patient access and benefits verification in one team.",
+     "source_id": "corvane-1"
+    }
+   ],
+   "unknowns": [
+    "Whether prior authorization is included in the centralization, since the source names only patient access and benefits verification",
+    "Whether this contact leads or influences the centralization or related purchasing decisions",
+    "The timeline and current status of the centralization",
+    "How prior authorization requests are prepared today, including staffing, volume, turnaround and denial rates",
+    "Which chart systems, payer portals or prior authorization tools Corvane uses, and whether the Tennessee sites use different ones",
+    "Which payers and therapies account for most of its prior authorization work",
+    "Whether Corvane sees prior authorization as a problem or has budget to address it"
+   ]
+  },
+  "draft": {
+   "subject": "centralizing patient access",
+   "body": "Hi Priya,\n\nWith two Tennessee sites bringing Corvane to 17 locations, moving patient access and benefits verification into one team sounds like a big project. My guess is that if prior auths are part of it, chasing missing chart evidence across sites could get harder.\n\nExample Health AI reads the chart, fills in the payer's form and lists missing evidence for your staff to review and submit.\n\nWill prior auths move to the central team too?"
+  },
+  "reply": "We looked at a tool like this last year and it got the clinical criteria wrong too often. Our nurses ended up redoing the work.",
+  "response": "Hi Priya,\n\nThat's a fair concern. If nurses have to redo the work, the tool isn't helping. Ours lists missing evidence, and your staff review and submit every request. I don't have accuracy figures for clinical criteria to hand, but I will find out.\n\nWhich payers or criteria caused the most trouble last time?",
+  "category": "objection"
+ },
+ {
+  "company": "Dunmere Pain & Spine",
+  "contact": "Ellis Grant",
+  "title": "Practice Administrator",
+  "stage": "do not contact",
+  "why": "Ellis asked to be removed from the email list.",
+  "due": "",
+  "sent": true,
+  "replied": true,
+  "research": {
+   "situation": "As of December 11, 2026, Dunmere Pain & Spine is hiring a Prior Authorization Coordinator, its third opening for the role since September, while its team handles roughly 90 authorization requests a week.",
+   "why_it_matters": "If the repeated openings reflect turnover or rising workload, a Practice Administrator may care about reducing the preparation time behind each request while staff still review and submit every one.",
+   "facts": [
+    {
+     "claim": "Dunmere is hiring for a prior authorization role.",
+     "quote": "Dunmere Pain & Spine posted for a Prior Authorization Coordinator",
+     "source_id": "dunmere-1"
+    },
+    {
+     "claim": "This is the third opening for the same role since September.",
+     "quote": "its third opening for the role since September",
+     "source_id": "dunmere-1"
+    },
+    {
+     "claim": "The team handles about 90 authorization requests a week.",
+     "quote": "the team handles roughly 90 authorization requests a week",
+     "source_id": "dunmere-1"
+    }
+   ],
+   "unknowns": [
+    "Whether the three openings reflect turnover, growth or an unfilled position",
+    "Whether the latest opening is still unfilled",
+    "How many people currently work on prior authorizations",
+    "How long each request takes to prepare, and whether there is a backlog",
+    "Denial rates and how often requests are returned for missing evidence",
+    "Which payers and procedures account for most of the requests",
+    "Which chart system and prior authorization tools or vendors they use now",
+    "Whether the Practice Administrator owns the prior authorization process or the budget for it"
+   ]
+  },
+  "draft": {
+   "subject": "prior auth prep",
+   "body": "Hi Ellis,\n\nDunmere is hiring its third Prior Authorization Coordinator since September, with roughly 90 requests coming through each week. I don't know the reason for the repeat openings, but my guess is that prep work is stretching the team.\n\nExample Health AI reads the chart, fills in the payer's form and lists any missing evidence, so your staff can review and submit each request.\n\nIs prep the slow part, or is it something else?"
+  },
+  "reply": "Please take me off your list.",
+  "response": "",
+  "category": "unsubscribe"
+ },
+ {
+  "company": "Eastlake Dermatology Partners",
+  "contact": "Morgan Yee",
+  "title": "VP of Operations",
+  "stage": "follow-up drafted",
+  "why": "no reply yet, one follow-up waiting for approval",
+  "due": "2026-12-30",
+  "sent": true,
+  "replied": false,
+  "research": {
+   "situation": "As of its December 4, 2026 announcement, Eastlake Dermatology Partners plans to add biologic therapy programs at 12 clinics in the first quarter of 2027.",
+   "why_it_matters": "Because biologics usually need payer approval before treatment can start, the expansion could increase prior authorization work across those clinics, which may fall within a VP of Operations' remit.",
+   "facts": [
+    {
+     "claim": "Eastlake announced it will add biologic therapy programs at 12 clinics in the first quarter of 2027.",
+     "quote": "Eastlake Dermatology Partners announced it will add biologic therapy programs at 12 clinics in the first quarter of 2027.",
+     "source_id": "eastlake-1"
+    },
+    {
+     "claim": "Biologics usually require payer approval before a patient can begin treatment.",
+     "quote": "Biologics usually need payer approval before a patient can start treatment.",
+     "source_id": "eastlake-1"
+    }
+   ],
+   "unknowns": [
+    "How Eastlake handles prior authorizations today, including who does the work and whether it is centralized or done at each clinic",
+    "Whether it already uses a prior authorization tool or outside vendor",
+    "Current and expected prior authorization volume, turnaround times and denial rates",
+    "Whether any Eastlake clinics already offer biologics, and how many clinics it has in total",
+    "Which payers and biologic drugs the new programs will involve",
+    "Which chart or EHR system the clinics use",
+    "Whether the VP of Operations owns the prior authorization process or the budget for it",
+    "Whether Eastlake plans to add staff or tools to support the launch",
+    "Whether the rollout is still on schedule for the first quarter of 2027"
+   ]
+  },
+  "draft": {
+   "subject": "biologics prior auths",
+   "body": "Hi Morgan,\n\nEastlake's plan to add biologic therapy programs at 12 clinics in the first quarter of 2027 is a big rollout. Since biologics usually need payer approval before treatment starts, my guess is that prior auth work could climb quickly at those clinics.\n\nExample Health AI reads the chart, fills in the payer's form and lists missing evidence, so your staff can review and submit.\n\nWho handles prior auths at Eastlake today?"
+  },
+  "follow_up": {
+   "subject": "biologics prior auths",
+   "body": "Hi Morgan,\n\nFor a dermatology patient waiting on a biologic, one missing chart detail could push back the start date. Catching it before the request goes out may help avoid that.\n\nWorth a look before the new programs open? If not, a quick \"no\" is fine."
+  }
+ },
+ {
+  "company": "Fenwick Regional Hospital",
+  "contact": "Robin Achebe",
+  "title": "Chief Information Officer",
+  "stage": "not a fit",
+  "why": "sells to clinics, this is a hospital system",
+  "due": "",
+  "sent": false,
+  "replied": false
+ },
+ {
+  "company": "Granby ENT Associates",
+  "contact": "Casey Lindqvist",
+  "title": "Chief Operating Officer",
+  "stage": "on hold",
+  "why": "evidence is out of date",
+  "due": "",
+  "sent": false,
+  "replied": false
+ },
+ {
+  "company": "Hollis Eye Institute",
+  "contact": "Jamie Okafor",
+  "title": "Director of Revenue Cycle",
+  "stage": "needs review",
+  "why": "source is about a different company",
+  "due": "",
+  "sent": false,
+  "replied": false
+ }
+]

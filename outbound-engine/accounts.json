@@ -1,0 +1,144 @@
+[
+ {
+  "company": "Alderway Orthopedics",
+  "domain": "alderway.example",
+  "employees": 320,
+  "type": "specialty clinic group",
+  "contact": "Dana Whitlock",
+  "title": "VP of Revenue Cycle",
+  "sources": [
+   {
+    "id": "alderway-1",
+    "date": "2026-12-08",
+    "url": "https://alderway.example/alderway-1",
+    "text": "Alderway Orthopedics opened its ninth and tenth clinics this month. The group now schedules about 1,400 surgical consults a month across Ohio and Indiana."
+   },
+   {
+    "id": "alderway-2",
+    "date": "2026-12-15",
+    "url": "https://alderway.example/alderway-2",
+    "text": "Job posting: Prior Authorization Specialist (4 openings). You will submit and track imaging and surgery authorizations across six payer portals and call payers on pending requests."
+   }
+  ],
+  "reply": "This is timely, we're drowning in auths after the new clinics. Can you do a call the week of January 4? Also, does it work with athenahealth?"
+ },
+ {
+  "company": "Brightmoor Cardiology",
+  "domain": "brightmoor.example",
+  "employees": 210,
+  "type": "specialty clinic group",
+  "contact": "Luis Ferrante",
+  "title": "Chief Operating Officer",
+  "sources": [
+   {
+    "id": "brightmoor-1",
+    "date": "2026-12-02",
+    "url": "https://brightmoor.example/brightmoor-1",
+    "text": "Brightmoor Cardiology named Luis Ferrante as Chief Operating Officer. In the announcement he said his first priority is cutting the time patients wait between a cardiology referral and an approved scan."
+   }
+  ],
+  "reply": "Not the right time. We're mid EHR migration until the end of March. Try me in April."
+ },
+ {
+  "company": "Corvane Infusion Centers",
+  "domain": "corvane.example",
+  "employees": 450,
+  "type": "infusion provider",
+  "contact": "Priya Raman",
+  "title": "Director of Patient Access",
+  "sources": [
+   {
+    "id": "corvane-1",
+    "date": "2026-11-24",
+    "url": "https://corvane.example/corvane-1",
+    "text": "Corvane Infusion Centers acquired two infusion sites in Tennessee, bringing its network to 17 locations. The company said it will centralize patient access and benefits verification in one team."
+   }
+  ],
+  "reply": "We looked at a tool like this last year and it got the clinical criteria wrong too often. Our nurses ended up redoing the work."
+ },
+ {
+  "company": "Dunmere Pain & Spine",
+  "domain": "dunmere.example",
+  "employees": 140,
+  "type": "specialty clinic group",
+  "contact": "Ellis Grant",
+  "title": "Practice Administrator",
+  "sources": [
+   {
+    "id": "dunmere-1",
+    "date": "2026-12-11",
+    "url": "https://dunmere.example/dunmere-1",
+    "text": "Dunmere Pain & Spine posted for a Prior Authorization Coordinator, its third opening for the role since September. The listing says the team handles roughly 90 authorization requests a week."
+   }
+  ],
+  "reply": "Please take me off your list."
+ },
+ {
+  "company": "Eastlake Dermatology Partners",
+  "domain": "eastlake.example",
+  "employees": 380,
+  "type": "specialty clinic group",
+  "contact": "Morgan Yee",
+  "title": "VP of Operations",
+  "sources": [
+   {
+    "id": "eastlake-1",
+    "date": "2026-12-04",
+    "url": "https://eastlake.example/eastlake-1",
+    "text": "Eastlake Dermatology Partners announced it will add biologic therapy programs at 12 clinics in the first quarter of 2027. Biologics usually need payer approval before a patient can start treatment."
+   }
+  ],
+  "reply": null
+ },
+ {
+  "company": "Fenwick Regional Hospital",
+  "domain": "fenwick.example",
+  "employees": 6200,
+  "type": "hospital system",
+  "contact": "Robin Achebe",
+  "title": "Chief Information Officer",
+  "sources": [
+   {
+    "id": "fenwick-1",
+    "date": "2026-12-10",
+    "url": "https://fenwick.example/fenwick-1",
+    "text": "Fenwick Regional Hospital is hiring for its centralized prior authorization department."
+   }
+  ],
+  "reply": null
+ },
+ {
+  "company": "Granby ENT Associates",
+  "domain": "granby.example",
+  "employees": 160,
+  "type": "specialty clinic group",
+  "contact": "Casey Lindqvist",
+  "title": "Chief Operating Officer",
+  "sources": [
+   {
+    "id": "granby-1",
+    "date": "2026-02-03",
+    "url": "https://granby.example/granby-1",
+    "text": "Granby ENT Associates posted two openings for authorization staff at its surgery center."
+   }
+  ],
+  "reply": null
+ },
+ {
+  "company": "Hollis Eye Institute",
+  "domain": "hollis.example",
+  "employees": 190,
+  "type": "specialty clinic group",
+  "contact": "Jamie Okafor",
+  "title": "Director of Revenue Cycle",
+  "sources": [
+   {
+    "id": "holliston-1",
+    "date": "2026-12-09",
+    "url": "https://holliston.example/jobs",
+    "text": "Holliston Eye Care, a retail optical chain, is hiring store managers in three states."
+   }
+  ],
+  "reply": null
+ }
+]
