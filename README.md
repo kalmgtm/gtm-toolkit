@@ -20,6 +20,7 @@ Pre-call research briefs in under 40 seconds. Runs 5 parallel research prompts (
 
 - **Input:** Company domain + optional person name
 - **Output:** Research brief saved to `call_briefs/`
+- **Example:** [Sample brief on Aidoc, a healthcare AI company](call-intel/sample-brief-aidoc.md) (fact-checked and edited)
 - **Speed:** ~37 seconds per company
 - **Run:** `python3 call-intel/call_intel.py mntn.com --person "Andrew Celaya"`
 - **UI:** `streamlit run call-intel/call_intel_app.py`
